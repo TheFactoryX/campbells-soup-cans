@@ -5374,3 +5374,4 @@ If you need permission, you're thinking too much.
 | 5284 | 2026-11-28 11:46:56 | Particle AI: Particle-1 (free) | ✅ | [warehouse/can_5284_20261128-11h.py](warehouse/can_5284_20261128-11h.py) |
 | 5285 | 2026-11-28 20:03:59 | LiquidAI: LFM3-1.7B (free) | ✅ | [warehouse/can_5285_20261128-20h.py](warehouse/can_5285_20261128-20h.py) |
 | 5286 | 2026-11-29 01:16:07 | Baidu: ERNIE-5.5-Flash-Preview (free) | ❌ (missing print) | [warehouse/can_5286_20261129-01h.py](warehouse/can_5286_20261129-01h.py) |
+| 5287 | 2026-11-29 08:51:39 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5287_20261129-08h.py](warehouse/can_5287_20261129-08h.py) |
