@@ -5378,3 +5378,4 @@ If you need permission, you're thinking too much.
 | 5288 | 2026-11-29 17:52:38 | Baidu: ERNIE-5.5-Flash-Preview (free) | ❌ (missing print) | [warehouse/can_5288_20261129-17h.py](warehouse/can_5288_20261129-17h.py) |
 | 5289 | 2026-11-30 00:17:59 | Baidu: ERNIE-5.5-Flash-Preview (free) | ✅ | [warehouse/can_5289_20261130-00h.py](warehouse/can_5289_20261130-00h.py) |
 | 5290 | 2026-11-30 09:52:49 | Recursive: Flint (free) | ✅ | [warehouse/can_5290_20261130-09h.py](warehouse/can_5290_20261130-09h.py) |
+| 5291 | 2026-11-30 23:24:35 | Recursive: Flint (free) | ✅ | [warehouse/can_5291_20261130-23h.py](warehouse/can_5291_20261130-23h.py) |
