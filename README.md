@@ -5376,3 +5376,4 @@ If you need permission, you're thinking too much.
 | 5286 | 2026-11-29 01:16:07 | Baidu: ERNIE-5.5-Flash-Preview (free) | ❌ (missing print) | [warehouse/can_5286_20261129-01h.py](warehouse/can_5286_20261129-01h.py) |
 | 5287 | 2026-11-29 08:51:39 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5287_20261129-08h.py](warehouse/can_5287_20261129-08h.py) |
 | 5288 | 2026-11-29 17:52:38 | Baidu: ERNIE-5.5-Flash-Preview (free) | ❌ (missing print) | [warehouse/can_5288_20261129-17h.py](warehouse/can_5288_20261129-17h.py) |
+| 5289 | 2026-11-30 00:17:59 | Baidu: ERNIE-5.5-Flash-Preview (free) | ✅ | [warehouse/can_5289_20261130-00h.py](warehouse/can_5289_20261130-00h.py) |
