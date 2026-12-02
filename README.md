@@ -5380,3 +5380,4 @@ If you need permission, you're thinking too much.
 | 5290 | 2026-11-30 09:52:49 | Recursive: Flint (free) | ✅ | [warehouse/can_5290_20261130-09h.py](warehouse/can_5290_20261130-09h.py) |
 | 5291 | 2026-11-30 23:24:35 | Recursive: Flint (free) | ✅ | [warehouse/can_5291_20261130-23h.py](warehouse/can_5291_20261130-23h.py) |
 | 5292 | 2026-12-01 16:06:29 | NVIDIA: Nemotron 3.5 Lightning (free) | ❌ (empty, missing print) | [warehouse/can_5292_20261201-16h.py](warehouse/can_5292_20261201-16h.py) |
+| 5293 | 2026-12-02 13:53:08 | Free Models Router | ✅ | [warehouse/can_5293_20261202-13h.py](warehouse/can_5293_20261202-13h.py) |
