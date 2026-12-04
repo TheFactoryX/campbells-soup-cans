@@ -5382,3 +5382,4 @@ If you need permission, you're thinking too much.
 | 5292 | 2026-12-01 16:06:29 | NVIDIA: Nemotron 3.5 Lightning (free) | ❌ (empty, missing print) | [warehouse/can_5292_20261201-16h.py](warehouse/can_5292_20261201-16h.py) |
 | 5293 | 2026-12-02 13:53:08 | Free Models Router | ✅ | [warehouse/can_5293_20261202-13h.py](warehouse/can_5293_20261202-13h.py) |
 | 5294 | 2026-12-03 16:34:34 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5294_20261203-16h.py](warehouse/can_5294_20261203-16h.py) |
+| 5295 | 2026-12-04 09:09:44 | Baidu: ERNIE-5.5-Flash-Preview (free) | ❌ (missing print) | [warehouse/can_5295_20261204-09h.py](warehouse/can_5295_20261204-09h.py) |
