@@ -5385,3 +5385,4 @@ If you need permission, you're thinking too much.
 | 5295 | 2026-12-04 09:09:44 | Baidu: ERNIE-5.5-Flash-Preview (free) | ❌ (missing print) | [warehouse/can_5295_20261204-09h.py](warehouse/can_5295_20261204-09h.py) |
 | 5296 | 2026-12-04 17:59:19 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5296_20261204-17h.py](warehouse/can_5296_20261204-17h.py) |
 | 5297 | 2026-12-05 00:58:52 | NVIDIA: Nemotron 3 Ultra (free) | ✅ | [warehouse/can_5297_20261205-00h.py](warehouse/can_5297_20261205-00h.py) |
+| 5298 | 2026-12-05 09:05:41 | Free Models Router | ✅ | [warehouse/can_5298_20261205-09h.py](warehouse/can_5298_20261205-09h.py) |
