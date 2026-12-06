@@ -5388,3 +5388,4 @@ If you need permission, you're thinking too much.
 | 5298 | 2026-12-05 09:05:41 | Free Models Router | ✅ | [warehouse/can_5298_20261205-09h.py](warehouse/can_5298_20261205-09h.py) |
 | 5299 | 2026-12-05 17:59:59 | NVIDIA: Nemotron 3 Ultra (free) | ✅ | [warehouse/can_5299_20261205-17h.py](warehouse/can_5299_20261205-17h.py) |
 | 5300 | 2026-12-06 00:06:04 | NVIDIA: Nemotron 3 Ultra (free) | ✅ | [warehouse/can_5300_20261206-00h.py](warehouse/can_5300_20261206-00h.py) |
+| 5301 | 2026-12-06 07:35:28 | NVIDIA: Nemotron 3 Nano Omni (free) | ✅ | [warehouse/can_5301_20261206-07h.py](warehouse/can_5301_20261206-07h.py) |
