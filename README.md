@@ -5390,3 +5390,4 @@ If you need permission, you're thinking too much.
 | 5300 | 2026-12-06 00:06:04 | NVIDIA: Nemotron 3 Ultra (free) | ✅ | [warehouse/can_5300_20261206-00h.py](warehouse/can_5300_20261206-00h.py) |
 | 5301 | 2026-12-06 07:35:28 | NVIDIA: Nemotron 3 Nano Omni (free) | ✅ | [warehouse/can_5301_20261206-07h.py](warehouse/can_5301_20261206-07h.py) |
 | 5302 | 2026-12-06 17:10:25 | LiquidAI: LFM3-1.7B (free) | ❌ (empty, missing print) | [warehouse/can_5302_20261206-17h.py](warehouse/can_5302_20261206-17h.py) |
+| 5303 | 2026-12-06 23:23:16 | Free Models Router | ✅ | [warehouse/can_5303_20261206-23h.py](warehouse/can_5303_20261206-23h.py) |
