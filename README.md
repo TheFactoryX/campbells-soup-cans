@@ -5393,3 +5393,4 @@ If you need permission, you're thinking too much.
 | 5303 | 2026-12-06 23:23:16 | Free Models Router | ✅ | [warehouse/can_5303_20261206-23h.py](warehouse/can_5303_20261206-23h.py) |
 | 5304 | 2026-12-07 08:14:46 | Tinsel Alpha | ✅ | [warehouse/can_5304_20261207-08h.py](warehouse/can_5304_20261207-08h.py) |
 | 5305 | 2026-12-07 21:57:17 | NVIDIA: Nemotron 3 Nano Omni (free) | ✅ | [warehouse/can_5305_20261207-21h.py](warehouse/can_5305_20261207-21h.py) |
+| 5306 | 2026-12-08 07:43:28 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5306_20261208-07h.py](warehouse/can_5306_20261208-07h.py) |
