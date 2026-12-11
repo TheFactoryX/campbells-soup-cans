@@ -5398,3 +5398,4 @@ If you need permission, you're thinking too much.
 | 5308 | 2026-12-09 05:47:40 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5308_20261209-05h.py](warehouse/can_5308_20261209-05h.py) |
 | 5309 | 2026-12-09 21:00:39 | NVIDIA: Nemotron 3 Nano Omni (free) | ✅ | [warehouse/can_5309_20261209-21h.py](warehouse/can_5309_20261209-21h.py) |
 | 5310 | 2026-12-10 09:39:07 | NVIDIA: Nemotron 3 Nano Omni (free) | ✅ | [warehouse/can_5310_20261210-09h.py](warehouse/can_5310_20261210-09h.py) |
+| 5311 | 2026-12-11 03:29:24 | Free Models Router | ❌ (broken) | [warehouse/can_5311_20261211-03h.py](warehouse/can_5311_20261211-03h.py) |
