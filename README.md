@@ -5400,3 +5400,4 @@ If you need permission, you're thinking too much.
 | 5310 | 2026-12-10 09:39:07 | NVIDIA: Nemotron 3 Nano Omni (free) | ✅ | [warehouse/can_5310_20261210-09h.py](warehouse/can_5310_20261210-09h.py) |
 | 5311 | 2026-12-11 03:29:24 | Free Models Router | ❌ (broken) | [warehouse/can_5311_20261211-03h.py](warehouse/can_5311_20261211-03h.py) |
 | 5312 | 2026-12-11 20:54:25 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5312_20261211-20h.py](warehouse/can_5312_20261211-20h.py) |
+| 5313 | 2026-12-12 11:07:17 | Qwen: Qwen3.5 Plus 2026-04-20 | ✅ | [warehouse/can_5313_20261212-11h.py](warehouse/can_5313_20261212-11h.py) |
