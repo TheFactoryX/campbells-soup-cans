@@ -5403,3 +5403,4 @@ If you need permission, you're thinking too much.
 | 5313 | 2026-12-12 11:07:17 | Qwen: Qwen3.5 Plus 2026-04-20 | ✅ | [warehouse/can_5313_20261212-11h.py](warehouse/can_5313_20261212-11h.py) |
 | 5314 | 2026-12-13 02:55:56 | NVIDIA: Nemotron 3 Nano Omni (free) | ✅ | [warehouse/can_5314_20261213-02h.py](warehouse/can_5314_20261213-02h.py) |
 | 5315 | 2026-12-13 17:45:17 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5315_20261213-17h.py](warehouse/can_5315_20261213-17h.py) |
+| 5316 | 2026-12-14 07:55:25 | Free Models Router | ❌ (broken) | [warehouse/can_5316_20261214-07h.py](warehouse/can_5316_20261214-07h.py) |
