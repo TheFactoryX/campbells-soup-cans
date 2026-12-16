@@ -5406,3 +5406,4 @@ If you need permission, you're thinking too much.
 | 5316 | 2026-12-14 07:55:25 | Free Models Router | ❌ (broken) | [warehouse/can_5316_20261214-07h.py](warehouse/can_5316_20261214-07h.py) |
 | 5317 | 2026-12-15 05:09:33 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5317_20261215-05h.py](warehouse/can_5317_20261215-05h.py) |
 | 5318 | 2026-12-16 01:12:53 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5318_20261216-01h.py](warehouse/can_5318_20261216-01h.py) |
+| 5319 | 2026-12-16 12:27:11 | NVIDIA: Nemotron 3.5 Super VL (free) | ✅ | [warehouse/can_5319_20261216-12h.py](warehouse/can_5319_20261216-12h.py) |
