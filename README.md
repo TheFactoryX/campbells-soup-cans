@@ -5411,3 +5411,4 @@ If you need permission, you're thinking too much.
 | 5321 | 2026-12-17 02:26:24 | NVIDIA: Nemotron 3.5 Super VL (free) | ✅ | [warehouse/can_5321_20261217-02h.py](warehouse/can_5321_20261217-02h.py) |
 | 5322 | 2026-12-17 09:52:13 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5322_20261217-09h.py](warehouse/can_5322_20261217-09h.py) |
 | 5323 | 2026-12-17 16:36:14 | NVIDIA: Nemotron 3 Ultra (free) | ❌ (empty, missing print) | [warehouse/can_5323_20261217-16h.py](warehouse/can_5323_20261217-16h.py) |
+| 5324 | 2026-12-17 21:14:44 | Z.ai: GLM Latest (free) | ❌ (missing print) | [warehouse/can_5324_20261217-21h.py](warehouse/can_5324_20261217-21h.py) |
