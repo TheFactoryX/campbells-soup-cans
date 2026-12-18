@@ -5413,3 +5413,4 @@ If you need permission, you're thinking too much.
 | 5323 | 2026-12-17 16:36:14 | NVIDIA: Nemotron 3 Ultra (free) | ❌ (empty, missing print) | [warehouse/can_5323_20261217-16h.py](warehouse/can_5323_20261217-16h.py) |
 | 5324 | 2026-12-17 21:14:44 | Z.ai: GLM Latest (free) | ❌ (missing print) | [warehouse/can_5324_20261217-21h.py](warehouse/can_5324_20261217-21h.py) |
 | 5325 | 2026-12-18 00:43:07 | LiquidAI: LFM3-1.7B (free) | ✅ | [warehouse/can_5325_20261218-00h.py](warehouse/can_5325_20261218-00h.py) |
+| 5326 | 2026-12-18 06:36:28 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5326_20261218-06h.py](warehouse/can_5326_20261218-06h.py) |
