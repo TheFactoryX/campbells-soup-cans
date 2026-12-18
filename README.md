@@ -5412,3 +5412,4 @@ If you need permission, you're thinking too much.
 | 5322 | 2026-12-17 09:52:13 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5322_20261217-09h.py](warehouse/can_5322_20261217-09h.py) |
 | 5323 | 2026-12-17 16:36:14 | NVIDIA: Nemotron 3 Ultra (free) | ❌ (empty, missing print) | [warehouse/can_5323_20261217-16h.py](warehouse/can_5323_20261217-16h.py) |
 | 5324 | 2026-12-17 21:14:44 | Z.ai: GLM Latest (free) | ❌ (missing print) | [warehouse/can_5324_20261217-21h.py](warehouse/can_5324_20261217-21h.py) |
+| 5325 | 2026-12-18 00:43:07 | LiquidAI: LFM3-1.7B (free) | ✅ | [warehouse/can_5325_20261218-00h.py](warehouse/can_5325_20261218-00h.py) |
