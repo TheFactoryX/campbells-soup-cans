@@ -5419,3 +5419,4 @@ If you need permission, you're thinking too much.
 | 5329 | 2026-12-18 22:48:40 | Amazon: Nova 2 Lite | ✅ | [warehouse/can_5329_20261218-22h.py](warehouse/can_5329_20261218-22h.py) |
 | 5330 | 2026-12-19 02:12:47 | MiniMax: MiniMax M2.5 | ✅ | [warehouse/can_5330_20261219-02h.py](warehouse/can_5330_20261219-02h.py) |
 | 5331 | 2026-12-19 07:57:17 | Z.ai: GLM 4.6 | ✅ | [warehouse/can_5331_20261219-07h.py](warehouse/can_5331_20261219-07h.py) |
+| 5332 | 2026-12-19 14:11:44 | Prime Intellect: INTELLECT-4 (free) | ❌ (broken) | [warehouse/can_5332_20261219-14h.py](warehouse/can_5332_20261219-14h.py) |
