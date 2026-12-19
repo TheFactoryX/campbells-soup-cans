@@ -5418,3 +5418,4 @@ If you need permission, you're thinking too much.
 | 5328 | 2026-12-18 18:55:35 | NVIDIA: Nemotron 3 Nano Omni (free) | ✅ | [warehouse/can_5328_20261218-18h.py](warehouse/can_5328_20261218-18h.py) |
 | 5329 | 2026-12-18 22:48:40 | Amazon: Nova 2 Lite | ✅ | [warehouse/can_5329_20261218-22h.py](warehouse/can_5329_20261218-22h.py) |
 | 5330 | 2026-12-19 02:12:47 | MiniMax: MiniMax M2.5 | ✅ | [warehouse/can_5330_20261219-02h.py](warehouse/can_5330_20261219-02h.py) |
+| 5331 | 2026-12-19 07:57:17 | Z.ai: GLM 4.6 | ✅ | [warehouse/can_5331_20261219-07h.py](warehouse/can_5331_20261219-07h.py) |
