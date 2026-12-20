@@ -5422,3 +5422,4 @@ If you need permission, you're thinking too much.
 | 5332 | 2026-12-19 14:11:44 | Prime Intellect: INTELLECT-4 (free) | ❌ (broken) | [warehouse/can_5332_20261219-14h.py](warehouse/can_5332_20261219-14h.py) |
 | 5333 | 2026-12-19 18:27:45 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5333_20261219-18h.py](warehouse/can_5333_20261219-18h.py) |
 | 5334 | 2026-12-19 22:10:23 | Perceptron: Perceptron Mk1 | ✅ | [warehouse/can_5334_20261219-22h.py](warehouse/can_5334_20261219-22h.py) |
+| 5335 | 2026-12-20 00:58:45 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5335_20261220-00h.py](warehouse/can_5335_20261220-00h.py) |
