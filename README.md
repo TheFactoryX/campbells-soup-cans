@@ -5428,3 +5428,4 @@ If you need permission, you're thinking too much.
 | 5338 | 2026-12-20 18:23:11 | NVIDIA: Nemotron 3 Nano Omni (free) | ✅ | [warehouse/can_5338_20261220-18h.py](warehouse/can_5338_20261220-18h.py) |
 | 5339 | 2026-12-20 22:24:37 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5339_20261220-22h.py](warehouse/can_5339_20261220-22h.py) |
 | 5340 | 2026-12-21 02:06:38 | Free Models Router | ❌ (empty, missing print) | [warehouse/can_5340_20261221-02h.py](warehouse/can_5340_20261221-02h.py) |
+| 5341 | 2026-12-21 08:56:12 | DeepSeek: DeepSeek V4 Flash 0731 | ✅ | [warehouse/can_5341_20261221-08h.py](warehouse/can_5341_20261221-08h.py) |
