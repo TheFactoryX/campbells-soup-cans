@@ -5432,3 +5432,4 @@ If you need permission, you're thinking too much.
 | 5342 | 2026-12-21 18:58:25 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5342_20261221-18h.py](warehouse/can_5342_20261221-18h.py) |
 | 5343 | 2026-12-22 01:27:00 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5343_20261222-01h.py](warehouse/can_5343_20261222-01h.py) |
 | 5344 | 2026-12-22 08:55:21 | Free Models Router | ✅ | [warehouse/can_5344_20261222-08h.py](warehouse/can_5344_20261222-08h.py) |
+| 5345 | 2026-12-22 16:47:22 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5345_20261222-16h.py](warehouse/can_5345_20261222-16h.py) |
