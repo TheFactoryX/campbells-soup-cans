@@ -5436,3 +5436,4 @@ If you need permission, you're thinking too much.
 | 5346 | 2026-12-22 21:58:30 | Free Models Router | ✅ | [warehouse/can_5346_20261222-21h.py](warehouse/can_5346_20261222-21h.py) |
 | 5347 | 2026-12-23 02:21:40 | Baidu: ERNIE-Light-DT-1.0 | ✅ | [warehouse/can_5347_20261223-02h.py](warehouse/can_5347_20261223-02h.py) |
 | 5348 | 2026-12-23 10:02:22 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5348_20261223-10h.py](warehouse/can_5348_20261223-10h.py) |
+| 5349 | 2026-12-23 17:18:12 | LiquidAI: LFM3-1.7B (free) | ❌ (empty, missing print) | [warehouse/can_5349_20261223-17h.py](warehouse/can_5349_20261223-17h.py) |
