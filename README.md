@@ -5437,3 +5437,4 @@ If you need permission, you're thinking too much.
 | 5347 | 2026-12-23 02:21:40 | Baidu: ERNIE-Light-DT-1.0 | ✅ | [warehouse/can_5347_20261223-02h.py](warehouse/can_5347_20261223-02h.py) |
 | 5348 | 2026-12-23 10:02:22 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5348_20261223-10h.py](warehouse/can_5348_20261223-10h.py) |
 | 5349 | 2026-12-23 17:18:12 | LiquidAI: LFM3-1.7B (free) | ❌ (empty, missing print) | [warehouse/can_5349_20261223-17h.py](warehouse/can_5349_20261223-17h.py) |
+| 5350 | 2026-12-23 22:57:29 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5350_20261223-22h.py](warehouse/can_5350_20261223-22h.py) |
