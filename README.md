@@ -5434,3 +5434,4 @@ If you need permission, you're thinking too much.
 | 5344 | 2026-12-22 08:55:21 | Free Models Router | ✅ | [warehouse/can_5344_20261222-08h.py](warehouse/can_5344_20261222-08h.py) |
 | 5345 | 2026-12-22 16:47:22 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5345_20261222-16h.py](warehouse/can_5345_20261222-16h.py) |
 | 5346 | 2026-12-22 21:58:30 | Free Models Router | ✅ | [warehouse/can_5346_20261222-21h.py](warehouse/can_5346_20261222-21h.py) |
+| 5347 | 2026-12-23 02:21:40 | Baidu: ERNIE-Light-DT-1.0 | ✅ | [warehouse/can_5347_20261223-02h.py](warehouse/can_5347_20261223-02h.py) |
