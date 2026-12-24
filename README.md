@@ -5441,3 +5441,4 @@ If you need permission, you're thinking too much.
 | 5351 | 2026-12-24 03:16:22 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5351_20261224-03h.py](warehouse/can_5351_20261224-03h.py) |
 | 5352 | 2026-12-24 10:40:19 | MoonshotAI: Kimi Pro Latest | ❌ (broken) | [warehouse/can_5352_20261224-10h.py](warehouse/can_5352_20261224-10h.py) |
 | 5353 | 2026-12-24 17:45:25 | Xiaomi: MiMo-V2.6-Pro-UltraSpeed | ✅ | [warehouse/can_5353_20261224-17h.py](warehouse/can_5353_20261224-17h.py) |
+| 5354 | 2026-12-24 22:56:26 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5354_20261224-22h.py](warehouse/can_5354_20261224-22h.py) |
