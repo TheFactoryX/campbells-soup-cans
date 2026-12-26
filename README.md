@@ -5449,3 +5449,4 @@ If you need permission, you're thinking too much.
 | 5359 | 2026-12-26 03:01:07 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5359_20261226-03h.py](warehouse/can_5359_20261226-03h.py) |
 | 5360 | 2026-12-26 10:00:52 | Free Models Router | ✅ | [warehouse/can_5360_20261226-10h.py](warehouse/can_5360_20261226-10h.py) |
 | 5361 | 2026-12-26 16:25:59 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5361_20261226-16h.py](warehouse/can_5361_20261226-16h.py) |
+| 5362 | 2026-12-26 20:54:57 | AionLabs: Aion-RP 1.0 (8B) | ✅ | [warehouse/can_5362_20261226-20h.py](warehouse/can_5362_20261226-20h.py) |
