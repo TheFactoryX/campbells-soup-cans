@@ -5448,3 +5448,4 @@ If you need permission, you're thinking too much.
 | 5358 | 2026-12-25 22:56:35 | Google: Gemma 4 26B A4B  (TEE) | ✅ | [warehouse/can_5358_20261225-22h.py](warehouse/can_5358_20261225-22h.py) |
 | 5359 | 2026-12-26 03:01:07 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5359_20261226-03h.py](warehouse/can_5359_20261226-03h.py) |
 | 5360 | 2026-12-26 10:00:52 | Free Models Router | ✅ | [warehouse/can_5360_20261226-10h.py](warehouse/can_5360_20261226-10h.py) |
+| 5361 | 2026-12-26 16:25:59 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5361_20261226-16h.py](warehouse/can_5361_20261226-16h.py) |
