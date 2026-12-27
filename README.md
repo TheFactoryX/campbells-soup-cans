@@ -5452,3 +5452,4 @@ If you need permission, you're thinking too much.
 | 5362 | 2026-12-26 20:54:57 | AionLabs: Aion-RP 1.0 (8B) | ✅ | [warehouse/can_5362_20261226-20h.py](warehouse/can_5362_20261226-20h.py) |
 | 5363 | 2026-12-27 00:50:14 | NVIDIA: Nemotron 3.5 Lightning (free) | ✅ | [warehouse/can_5363_20261227-00h.py](warehouse/can_5363_20261227-00h.py) |
 | 5364 | 2026-12-27 07:16:39 | Particle AI: Particle-1 (free) | ❌ (missing print) | [warehouse/can_5364_20261227-07h.py](warehouse/can_5364_20261227-07h.py) |
+| 5365 | 2026-12-27 15:21:28 | LiquidAI: LFM3-1.7B (free) | ✅ | [warehouse/can_5365_20261227-15h.py](warehouse/can_5365_20261227-15h.py) |
