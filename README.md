@@ -5454,3 +5454,4 @@ If you need permission, you're thinking too much.
 | 5364 | 2026-12-27 07:16:39 | Particle AI: Particle-1 (free) | ❌ (missing print) | [warehouse/can_5364_20261227-07h.py](warehouse/can_5364_20261227-07h.py) |
 | 5365 | 2026-12-27 15:21:28 | LiquidAI: LFM3-1.7B (free) | ✅ | [warehouse/can_5365_20261227-15h.py](warehouse/can_5365_20261227-15h.py) |
 | 5366 | 2026-12-27 20:40:10 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5366_20261227-20h.py](warehouse/can_5366_20261227-20h.py) |
+| 5367 | 2026-12-28 01:06:06 | Free Models Router | ✅ | [warehouse/can_5367_20261228-01h.py](warehouse/can_5367_20261228-01h.py) |
