@@ -5455,3 +5455,4 @@ If you need permission, you're thinking too much.
 | 5365 | 2026-12-27 15:21:28 | LiquidAI: LFM3-1.7B (free) | ✅ | [warehouse/can_5365_20261227-15h.py](warehouse/can_5365_20261227-15h.py) |
 | 5366 | 2026-12-27 20:40:10 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5366_20261227-20h.py](warehouse/can_5366_20261227-20h.py) |
 | 5367 | 2026-12-28 01:06:06 | Free Models Router | ✅ | [warehouse/can_5367_20261228-01h.py](warehouse/can_5367_20261228-01h.py) |
+| 5368 | 2026-12-28 08:07:41 | NVIDIA: Nemotron 3.5 Super VL (free) | ✅ | [warehouse/can_5368_20261228-08h.py](warehouse/can_5368_20261228-08h.py) |
