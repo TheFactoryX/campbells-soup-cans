@@ -5459,3 +5459,4 @@ If you need permission, you're thinking too much.
 | 5369 | 2026-12-28 19:01:53 | NVIDIA: Nemotron 3 Nano Omni (free) | ❌ (empty, missing print) | [warehouse/can_5369_20261228-19h.py](warehouse/can_5369_20261228-19h.py) |
 | 5370 | 2026-12-29 02:24:36 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5370_20261229-02h.py](warehouse/can_5370_20261229-02h.py) |
 | 5371 | 2026-12-29 10:59:29 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5371_20261229-10h.py](warehouse/can_5371_20261229-10h.py) |
+| 5372 | 2026-12-29 18:50:23 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5372_20261229-18h.py](warehouse/can_5372_20261229-18h.py) |
