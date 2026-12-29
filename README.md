@@ -5457,3 +5457,4 @@ If you need permission, you're thinking too much.
 | 5367 | 2026-12-28 01:06:06 | Free Models Router | ✅ | [warehouse/can_5367_20261228-01h.py](warehouse/can_5367_20261228-01h.py) |
 | 5368 | 2026-12-28 08:07:41 | NVIDIA: Nemotron 3.5 Super VL (free) | ✅ | [warehouse/can_5368_20261228-08h.py](warehouse/can_5368_20261228-08h.py) |
 | 5369 | 2026-12-28 19:01:53 | NVIDIA: Nemotron 3 Nano Omni (free) | ❌ (empty, missing print) | [warehouse/can_5369_20261228-19h.py](warehouse/can_5369_20261228-19h.py) |
+| 5370 | 2026-12-29 02:24:36 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5370_20261229-02h.py](warehouse/can_5370_20261229-02h.py) |
