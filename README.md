@@ -5460,3 +5460,4 @@ If you need permission, you're thinking too much.
 | 5370 | 2026-12-29 02:24:36 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5370_20261229-02h.py](warehouse/can_5370_20261229-02h.py) |
 | 5371 | 2026-12-29 10:59:29 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5371_20261229-10h.py](warehouse/can_5371_20261229-10h.py) |
 | 5372 | 2026-12-29 18:50:23 | Recursive: Flint 1.1 (free) | ✅ | [warehouse/can_5372_20261229-18h.py](warehouse/can_5372_20261229-18h.py) |
+| 5373 | 2026-12-30 00:38:43 | Recursive: Flint 1.1 (free) | ❌ (broken) | [warehouse/can_5373_20261230-00h.py](warehouse/can_5373_20261230-00h.py) |
