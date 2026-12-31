@@ -5464,3 +5464,4 @@ If you need permission, you're thinking too much.
 | 5374 | 2026-12-30 07:54:55 | NVIDIA: Nemotron 3 Nano Omni (free) | ❌ (empty, missing print) | [warehouse/can_5374_20261230-07h.py](warehouse/can_5374_20261230-07h.py) |
 | 5375 | 2026-12-30 16:06:25 | NVIDIA: Nemotron 3 Ultra (free) | ✅ | [warehouse/can_5375_20261230-16h.py](warehouse/can_5375_20261230-16h.py) |
 | 5376 | 2026-12-30 22:05:51 | NVIDIA: Nemotron 3 Ultra (free) | ✅ | [warehouse/can_5376_20261230-22h.py](warehouse/can_5376_20261230-22h.py) |
+| 5377 | 2026-12-31 02:43:21 | Qwen: Qwen3 VL 8B Instruct | ❌ (broken) | [warehouse/can_5377_20261231-02h.py](warehouse/can_5377_20261231-02h.py) |
