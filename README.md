@@ -5466,3 +5466,4 @@ If you need permission, you're thinking too much.
 | 5376 | 2026-12-30 22:05:51 | NVIDIA: Nemotron 3 Ultra (free) | ✅ | [warehouse/can_5376_20261230-22h.py](warehouse/can_5376_20261230-22h.py) |
 | 5377 | 2026-12-31 02:43:21 | Qwen: Qwen3 VL 8B Instruct | ❌ (broken) | [warehouse/can_5377_20261231-02h.py](warehouse/can_5377_20261231-02h.py) |
 | 5378 | 2026-12-31 10:57:38 | Recursive: Flint Latest (free) | ✅ | [warehouse/can_5378_20261231-10h.py](warehouse/can_5378_20261231-10h.py) |
+| 5379 | 2026-12-31 18:46:56 | LiquidAI: LFM3-1.7B (free) | ❌ (empty, missing print) | [warehouse/can_5379_20261231-18h.py](warehouse/can_5379_20261231-18h.py) |
